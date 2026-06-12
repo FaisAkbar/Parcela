@@ -116,8 +116,8 @@ class PreferenceRepository(
         "Optimizer",
         "Optimizer method applied to solve parcel delivery problem.",
         "ACO",
-        mapOf("ACO" to "Ant Colony Optimization", "ABC" to "Artificial Bee Colony"),
-        mapOf("ACO" to "Ant Colony Optimization", "ABC" to "Artificial Bee Colony"),
+        mapOf("ACO" to "Ant Colony Optimization", "ABC" to "Artificial Bee Colony", "CSO" to "Cheetah Search Optimization"),
+        mapOf("ACO" to "Ant Colony Optimization", "ABC" to "Artificial Bee Colony", "CSO" to "Cheetah Search Optimization"),
       ))
     prefs.put(PreferencesKeys.HOST,
       StringPreference(PreferencesKeys.HOST,

@@ -5,6 +5,7 @@ import android.os.Build
 import androidx.annotation.RequiresApi
 import ap.mobile.composablemap.abc.BeeColony
 import ap.mobile.composablemap.aco.AntColony
+import ap.mobile.composablemap.cso.CheetahGroup
 import ap.mobile.composablemap.model.ParcelMapItem
 import ap.mobile.composablemap.optimizer.Delivery
 import ap.mobile.composablemap.optimizer.Optimizer
@@ -372,6 +373,7 @@ class ParcelRepository(val context: Context) {
               AntColony(parcels, progress = progress, report = ::report, startAtParcel = parcel, useHeuristicInit = useHeuristicInit)
             Optimizer.ABC ->
               BeeColony(parcels, progress = progress, report = ::report, startAtParcel = parcel)
+            Optimizer.CSO -> CheetahGroup(parcels, progress = progress, report = ::report, startAtParcel = parcel)
           }
           val elapsed = measureTimeMillis {
             // runBlocking(Dispatchers.IO) {
